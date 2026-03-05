@@ -1,0 +1,32 @@
+# ─── Entornos virtuales ──────────────────────────────────────────────────────
+venv/
+.venv/
+env/
+__pycache__/
+*.pyc
+*.pyo
+
+# ─── Variables de entorno (API Keys) ─────────────────────────────────────────
+.env
+frontend/.env
+
+# ─── Archivos subidos por usuarios ───────────────────────────────────────────
+uploads/
+*.pdf
+*.png
+*.jpg
+*.jpeg
+*.tiff
+
+# ─── Frontend ─────────────────────────────────────────────────────────────────
+frontend/node_modules/
+frontend/dist/
+
+# ─── Sistema operativo ───────────────────────────────────────────────────────
+.DS_Store
+Thumbs.db
+
+# ─── IDEs ────────────────────────────────────────────────────────────────────
+.vscode/
+.idea/
+*.swp
